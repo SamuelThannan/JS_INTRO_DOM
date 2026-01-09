@@ -1,0 +1,13 @@
+body{
+    background: #ecf598
+}
+
+.important{
+    color: #9b3c3c;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    background: #e69ae6;
+    text-align: center;
+    padding: 1rem 0;
+}
